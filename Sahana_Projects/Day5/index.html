@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+   <form>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+            <tr>
+                <td><label for="name">Name</label></td>
+                <td> <input name="name" id="name" type="text" placeholder="Ex:Sahana" required/><br></td>
+            </tr>
+            <tr>
+                <td><label for="lastname">Last Name</label></td>
+                <td><input name="lastname"id="lastname" type="text" placeholder="S"/><br></td>
+            </tr>
+            <tr>
+                <td><label for="mail">email</label></td>
+                <td><input name="mail" id="mail" type="email" placeholder="ex:sanu@gmail.com" required/><br></td>
+            </tr>
+            <tr>
+                <td><label for="dob">DOB</label></td>
+                <td><input name="dob" id="dob" type="date" min="18" max="35"/><br></td>
+            </tr>
+            <tr>
+                <td><label for="Mobile Num">Mobile Number</label></td>
+                <td><input name="Mobile Num" id="Mobile Num" type="tel"><br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input name="password" id="name" type="password" required/><br></td>
+            </tr>
+            <tr>
+                <td><label for="cpassword">Confirm Password</label></td>
+                <td> <input name="cpassword" id="cpassword" type="password"><br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="age">Age</label></td>
+                <td><input name="age" id="age" type="number" min="18" max="45"><br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender</label></td>
+                <td><input type="radio" name="gender" id="gender" value="Male"> <label>Male</label>
+                    <input type="radio" name="gender" id="gender" value="Female"> <label>Female</label>
+                    <input type="radio" name="gender" id="gender" value="Others"> <label>Others</label> <br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="Selection">Select Country</label></td>
+                <td><select name="Country" id="Country">
+                    <option value="">INDIA</option>
+                    <option value="">USA</option>
+                    <option value="">EUROPE</option>
+                </select><br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="upload">Upload Pic</label></td>
+                <td><input type="file" name="upload" id="upload"><br>
+                </td>
+            </tr>
+            <tr>
+            </table>
+        </form>
+    </fieldset><br> 
+
+            <td><input type="reset"></td>
+            <td><input type="Submit"/></td><br>
+
+   <label for="">FEEDBACK</label><br>
+
+   <textarea name="" id="" cols="100" rows="5"></textarea>
+</body>
+</html>
